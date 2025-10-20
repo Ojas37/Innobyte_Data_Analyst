@@ -1,0 +1,4 @@
+echo .venv/ >> .gitignore
+echo data/*.csv >> .gitignore
+echo images/ >> .gitignore
+echo __pycache__/ >> .gitignore
