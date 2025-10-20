@@ -2,7 +2,7 @@
 
 ## Project ID: 78G0OL
 
-[cite_start]This project involves a comprehensive analysis of an Amazon sales transaction dataset to extract actionable insights and recommendations for optimizing sales strategies, inventory management, and overall business performance, as part of the Data Analyst internship task at InnoByte Services[cite: 10].
+This project involves a comprehensive analysis of an Amazon sales transaction dataset to extract actionable insights and recommendations for optimizing sales strategies, inventory management, and overall business performance, as part of the Data Analyst internship task at InnoByte Services[cite: 10].
 
 ---
 
